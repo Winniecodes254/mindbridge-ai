@@ -15,6 +15,12 @@ The platform provides an interactive space where users can explore mental wellne
 * **Emergency Contacts:** Save an emergency contact for quick reference.
 * **Professional Support:** Explore options for finding professional assistance.
 
+## WebMCP (Experimental)
+
+When the browser provides `navigator.modelContext.registerTool`, MindBridge registers tools for navigating its pages, starting or stopping the Calm Corner breathing exercise, and drafting a message in the AI Support composer. The draft is never submitted by the tool; the user reviews and sends it through the normal interface. Emergency calling and contacting a trusted person are not exposed as agent actions.
+
+WebMCP is an experimental browser API and is not available in every browser or configuration. Use a browser and AI agent that support WebMCP, and follow the current [Chrome WebMCP early preview guidance](https://developer.chrome.com/blog/webmcp-epp). The existing website controls continue to work when WebMCP is unavailable. These browser tools are separate from the backend's USSD endpoints and do not create an MCP server.
+
 ## Technologies Used
 
 * React

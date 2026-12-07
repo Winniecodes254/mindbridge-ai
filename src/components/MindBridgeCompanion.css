@@ -1,0 +1,571 @@
+/* COMPANION SCENE */
+.companion-scene {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: teddyEntrance 1.2s ease-out both;
+    overflow: visible;
+    padding: 25px 15px 35px;
+    filter: drop-shadow(0 12px 22px rgba(181,
+    51, 196, 0.18));
+}
+
+/* SOFT CLOUDS */
+.companion-cloud {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(35px);
+    opacity: 0.7;
+    animation: cloudFloat 5s ease-in-out infinite;
+}
+
+.cloud-one {
+    width: 180px;
+    height: 150px;
+    background: #F6DCE5;
+    top: 70px;
+    left: 15%;
+}
+
+.cloud-two {
+    width: 200px;
+    height: 170px;
+    background: #DCEEDF;
+    bottom: 70px;
+    right: 10%;
+    animation-delay: 2s;
+}
+
+@keyframes cloudFloat {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* TEDDY CHARACTER */
+.companion-character {
+    position: relative;
+    width: 230px;
+    height: 290px;
+    z-index: 2;
+    animation: teddyFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 18px 15px rgba(95, 75, 80, 0.15));
+}
+
+@keyframes teddyFloat {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* HEAD */
+.companion-head {
+    position: absolute;
+    width: 175px;
+    height: 155px;
+    background: linear-gradient(145deg, #F9E5C9, #D9B997);
+    border-radius: 48% 48% 45% 45%;
+    top: 30px;
+    left: 27px;
+    z-index: 3;
+    box-shadow: inset -8px -8px 15px rgba(130, 90, 60, 0.12);
+}
+
+/* EARS */
+.companion-ear {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    background: #E7C8A7;
+    border-radius: 50%;
+    top: 15px;
+    z-index: 2;
+}
+
+.ear-left {
+    left: 25px;
+}
+
+.ear-right {
+    right: 25px;
+}
+
+/* EYES */
+.companion-eye {
+    position: absolute;
+    width: 12px;
+    height: 16px;
+    background: #49372F;
+    border-radius: 50%;
+    top: 65px;
+    animation: blink 4s infinite;
+    animation: teddyBlink 5s infinite;
+transform-origin: center;
+}
+
+.eye-left {
+    left: 48px;
+}
+
+.eye-right {
+    right: 48px;
+}
+
+@keyframes blink {
+    0%, 45%, 49%, 100% {
+        transform: scaleY(1);
+    }
+
+    47% {
+        transform: scaleY(0.1);
+    }
+}
+
+/* CHEEKS */
+.companion-cheek {
+    position: absolute;
+    width: 23px;
+    height: 13px;
+    background: #E9A9AD;
+    border-radius: 50%;
+    top: 91px;
+    opacity: 0.8;
+}
+
+.cheek-left {
+    left: 23px;
+}
+
+.cheek-right {
+    right: 23px;
+}
+
+/* NOSE AND MOUTH */
+.companion-nose {
+    position: absolute;
+    width: 15px;
+    height: 11px;
+    background: #79534B;
+    border-radius: 50%;
+    top: 88px;
+    left: 80px;
+}
+
+.companion-mouth {
+    position: absolute;
+    width: 15px;
+    height: 8px;
+    border-bottom: 2px solid #79534B;
+    border-radius: 50%;
+    top: 99px;
+    left: 80px;
+}
+
+/* BOW */
+.companion-bow {
+    position: absolute;
+    top: -17px;
+    right: 20px;
+    color: #C28BB7;
+    font-size: 38px;
+    transform: rotate(15deg);
+}
+
+/* BODY */
+.companion-body {
+    position: absolute;
+    width: 135px;
+    height: 125px;
+    background: linear-gradient(145deg, #F4DCC0, #D8B795);
+    border-radius: 45% 45% 40% 40%;
+    top: 155px;
+    left: 47px;
+    z-index: 2;
+    box-shadow: inset -8px -8px 15px rgba(130, 90, 60, 0.1);
+}
+
+.companion-heart {
+    position: absolute;
+    top: 42px;
+    left: 55px;
+    color: #D991A9;
+    font-size: 25px;
+}
+
+/* ARMS */
+.companion-arm {
+    position: absolute;
+    width: 42px;
+    height: 85px;
+    background: #E5C4A1;
+    border-radius: 40px;
+    top: 165px;
+    z-index: 1;
+}
+
+.arm-left {
+    left: 15px;
+    transform: rotate(25deg);
+}
+
+.arm-right {
+    right: 15px;
+    transform: rotate(-25deg);
+    transform-origin: top center;
+    animation: teddyWave 2s ease-in-out infinite;
+}
+
+@keyframes teddyWave {
+    0%, 100% {
+        transform: rotate(-25deg);
+    }
+
+    50% {
+        transform: rotate(-65deg);
+    }
+}
+
+/* FEET */
+.companion-foot {
+    position: absolute;
+    width: 65px;
+    height: 43px;
+    background: #D8B795;
+    border-radius: 50%;
+    top: 250px;
+    z-index: 1;
+}
+
+.foot-left {
+    left: 40px;
+}
+
+.foot-right {
+    right: 40px;
+}
+
+/* FLOATING DECORATIONS */
+.companion-sparkle {
+    position: absolute;
+    color: #C28BB7;
+    font-size: 30px;
+    z-index: 4;
+    animation: sparkleFloat 3s ease-in-out infinite;
+    animation: sparkleFloat 4s ease-in-out infinite;
+}
+
+.sparkle-one {
+    top: 70px;
+    right: 20%;
+}
+
+.sparkle-two {
+    bottom: 100px;
+    left: 20%;
+    color: #D991A9;
+    animation-delay: 1s;
+}
+
+@keyframes sparkleFloat {
+    50% {
+        transform: translateY(-15px) rotate(15deg);
+    }
+}
+
+/* CAPTION */
+.companion-caption {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 90%;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    color: #527568;
+    font-size: 13px;
+    box-shadow: 0 8px 25px rgba(100, 90, 110, 0.1);
+}
+
+.companion-caption span {
+    color: #D991A9;
+}
+/* Gentle teddy bear movement */
+.companion-character {
+  animation: teddyBreathing 4s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.companion-head {
+  animation: teddyHeadTilt 5s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+@keyframes teddyBreathing {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-5px) scale(1.015);
+  }
+}
+
+@keyframes teddyHeadTilt {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(2deg);
+  }
+}
+@keyframes teddyBlink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+
+  46% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes sparkleFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.65;
+  }
+
+  50% {
+    transform: translateY(-12px) scale(1.15);
+    opacity: 1;
+  }
+}
+
+.sparkle-two {
+  animation-delay: 1.5s;
+}
+.companion-scene::before {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(224, 207, 244, 0.4),
+    rgba(249, 226, 237, 0.15),
+    transparent 70%
+  );
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+  animation: dreamyGlow 5s ease-in-out infinite;
+}
+
+@keyframes dreamyGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: translateX(-50%) scale(0.95);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.08);
+  }
+}
+/* =================================
+   NEW FLUFFY MINDBRIDGE TEDDY
+================================= */
+
+.companion-scene {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 500px;
+  overflow: visible;
+}
+
+.companion-teddy {
+  display: block;
+  width: min(100%, 600px);
+  height: auto;
+  object-fit: contain;
+  position: relative;
+z-index: 1;
+  border-radius: 0;
+  filter: drop-shadow(0 18px 25px rgba(113, 72, 155, 0.2));
+  animation: fluffyTeddyFloat 4s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+@keyframes fluffyTeddyFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-0.5deg);
+  }
+
+  25% {
+    transform: translateY(-5px) rotate(0.3deg);
+  }
+
+  50% {
+    transform: translateY(-11px) rotate(0.7deg);
+  }
+
+  75% {
+    transform: translateY(-5px) rotate(0deg);
+  }
+}
+
+/* Floating hearts around the teddy */
+
+.companion-sparkle {
+  position: absolute;
+  z-index: 2;
+  color: #d77bdc;
+  font-size: 30px;
+  animation: teddyHeartFloat 4s ease-in-out infinite;
+}
+
+.sparkle-one {
+  top: 12%;
+  left: 8%;
+}
+
+.sparkle-two {
+  top: 25%;
+  right: 8%;
+  animation-delay: 1s;
+}
+
+.sparkle-three {
+  bottom: 25%;
+  left: 12%;
+  animation-delay: 2s;
+}
+
+@keyframes teddyHeartFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: translateY(-13px) scale(1.15);
+    opacity: 1;
+  }
+}
+
+.companion-caption {
+  margin-top: -5px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #76528f;
+  font-size: 13px;
+  box-shadow: 0 8px 25px rgba(135, 100, 160, 0.1);
+}
+/* Dreamy lavender teddy background */
+.companion-scene {
+  isolation: isolate;
+}
+
+.companion-scene::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(220, 202, 245, 0.65),
+    rgba(246, 220, 237, 0.3),
+    transparent 72%
+  );
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+  animation: haloPulse 5s ease-in-out infinite;
+}
+
+@keyframes haloPulse {
+  0%, 100% {
+    opacity: 0.65;
+    scale: 0.95;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.08;
+  }
+}
+.teddy-ground-shadow {
+  width: 190px;
+  height: 22px;
+  margin-top: -12px;
+  border-radius: 50%;
+  background: rgba(115, 86, 139, 0.17);
+  filter: blur(12px);
+  animation: shadowBreathing 4s ease-in-out infinite;
+}
+
+@keyframes shadowBreathing {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: scaleX(0.78);
+    opacity: 0.2;
+  }
+}
+/* Mobile teddy layout */
+@media (max-width: 768px) {
+  .companion-scene {
+    min-height: 380px;
+    padding: 20px 10px;
+  }
+
+  .companion-teddy {
+    width: min(100%, 420px);
+  }
+
+  .companion-scene::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .teddy-ground-shadow {
+    width: 140px;
+  }
+
+  .companion-caption {
+    font-size: 11px;
+    text-align: center;
+  }
+}
+/* Teddy entrance animation */
+.companion-teddy {
+animation: fluffyTeddyFloat 4s ease-in-out infinite;
+}
+
+@keyframes teddyEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

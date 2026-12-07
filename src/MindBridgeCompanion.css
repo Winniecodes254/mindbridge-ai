@@ -1,0 +1,187 @@
+.companion-scene {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    isolation: isolate;
+}
+
+/* Teddy floating */
+
+.teddy-container {
+    position: relative;
+    z-index: 3;
+    animation: teddyFloat 4s ease-in-out infinite;
+}
+
+.teddy {
+    width: 290px;
+    height: 340px;
+    overflow: visible;
+    filter: drop-shadow(0 15px 12px rgba(117, 89, 104, .13));
+}
+
+@keyframes teddyFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Waving hand */
+
+.teddy-wave {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: teddyWave 2.5s ease-in-out infinite;
+}
+
+@keyframes teddyWave {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(-18deg);
+    }
+}
+
+/* Blinking eyes */
+
+.teddy-eyes {
+    animation: teddyBlink 4s infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+@keyframes teddyBlink {
+    0%, 45%, 48%, 100% {
+        transform: scaleY(1);
+    }
+
+    46%, 47% {
+        transform: scaleY(.08);
+    }
+}
+
+/* Cloud decorations */
+
+.cloud {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(35px);
+    z-index: 0;
+    opacity: .75;
+}
+
+.cloud-one {
+    width: 180px;
+    height: 130px;
+    background: #E7DDF7;
+    top: 60px;
+    left: 5px;
+}
+
+.cloud-two {
+    width: 180px;
+    height: 150px;
+    background: #F7DCE5;
+    right: 0;
+    top: 120px;
+}
+
+.cloud-three {
+    width: 190px;
+    height: 100px;
+    background: #D7EBDD;
+    bottom: 45px;
+    left: 90px;
+}
+
+/* Cloud platform */
+
+.cloud-platform {
+    position: absolute;
+    width: 260px;
+    height: 55px;
+    bottom: 48px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: #FFFFFF;
+    opacity: .85;
+    filter: blur(13px);
+    z-index: 1;
+}
+
+/* Floating decorations */
+
+.floating-heart {
+    position: absolute;
+    font-size: 27px;
+    color: #D7A6C5;
+    z-index: 4;
+    animation: decorationFloat 3s ease-in-out infinite;
+}
+
+.heart-one {
+    top: 75px;
+    left: 65px;
+}
+
+.heart-two {
+    top: 125px;
+    right: 45px;
+    color: #B8A5DD;
+    animation-delay: .8s;
+}
+
+.heart-three {
+    bottom: 110px;
+    right: 60px;
+    color: #D7B6C9;
+    animation-delay: 1.5s;
+}
+
+@keyframes decorationFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-13px) rotate(12deg);
+    }
+}
+
+/* Caption */
+
+.companion-caption {
+    position: absolute;
+    bottom: 5px;
+    z-index: 5;
+    color: #789487;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.companion-caption span {
+    color: #D991A9;
+    font-size: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .teddy-container,
+    .teddy-wave,
+    .teddy-eyes,
+    .floating-heart {
+        animation: none;
+    }
+}
